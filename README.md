@@ -29,7 +29,7 @@ A small maze game where you tilt the entire device to play the game. The reading
 
 ![Circuit schematic](./schematic.png)
 
-> [!NOTE] This will be hand soldered on a perfboard, NO Professional PCB will be used.
+> [!NOTE] This will be hand soldered on a 0 PCB, NO Professional PCB will be used, <a href="https://wokwi.com/projects/483370405932376065">this</a> wokwi project can also be used for reference for wiring
 
 </div>
 
@@ -39,9 +39,11 @@ A small maze game where you tilt the entire device to play the game. The reading
 
 | Component | Quantity | Purpose |
 |-----------|----------|-------------|
-| Xiao ESP32 S3 | 1 | main microcontroller for processing |
+| Xiao ESP32 S3 OR C3 | 1 | main microcontroller for processing |
 | MPU6050 | 1 | Accelerometer for orientation data |
 | ILI9341 TFT 320x240 | 1 | Display to show everything |
+| 0 PCB | 1 | To join Wires on |
+| Wires | __ | To join everything on the PCB |
 
 ---
 
