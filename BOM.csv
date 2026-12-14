@@ -1,4 +1,5 @@
 Item,Qty,Supplier,Cost/item,Total Cost,link
 TFT ILI9341,1,robu.in,$7.30,$7.30,https://robu.in/product/ntl-28-inch-spi-touch-screen-module-tft-interface-240320-v12/
 Xiao ESP32 S3,1,robu.in,$12.80,$12.80,https://robu.in/product/seeed-studio-xiao-esp32s3-2-4ghz-wifi-ble-5-0/
+MPU 6050,1,robu.in,$1.66,$1.66,https://robu.in/product/mpu-6050-gyro-sensor-2-accelerometer/
 Estimated total shipping,1,,,$5.80,
