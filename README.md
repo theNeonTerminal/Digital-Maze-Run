@@ -15,8 +15,15 @@ A small maze game where you tilt the entire device to play the game. The reading
 
 <div align="center">
 
-![Main Maze](./maze-main.png)
+![Main Menu](./1.jpeg)
+> Image of the main menu
+
+![First Maze](./2.jpeg)
 > Image of the main maze used in the game
+
+![Second Maze](./3.jpeg)
+> Image of the second maze used in the game
+
 </div>
 
 ---
